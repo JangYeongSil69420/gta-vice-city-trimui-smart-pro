@@ -1,0 +1,7 @@
+{
+  "label": "GTA Vice City",
+  "icon": "icon.png",
+  "iconsel": "icon.png",
+  "launch": "launch.sh",
+  "description": "Grand Theft Auto: Vice City (reVC native engine). Needs your own PC game files."
+}

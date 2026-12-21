@@ -1,0 +1,14 @@
+# Text files must keep Unix (LF) line endings — the console runs Linux and busybox sh.
+*.sh text eol=lf
+*.cfg text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+
+# Binary files (never touch content or line endings)
+bin/* binary
+lib/* binary
+gamefiles/data/* binary
+gamefiles/models/* binary
+gamefiles/TEXT/* binary
+*.png binary

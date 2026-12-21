@@ -1,0 +1,8 @@
+# Remove runtime / environment files, macOS and Windows junk
+.DS_Store
+Thumbs.db
+
+# Generated on the console by the launcher
+log.txt
+game_path.txt
+game_path.txt.tmp
