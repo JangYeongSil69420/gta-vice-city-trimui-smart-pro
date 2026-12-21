@@ -19,7 +19,11 @@ INSTALL
    (your originals are saved in the "reVC_original_backup" folder there).
 
 CONTROLS
-Menus and gameplay use the built-in pad. If buttons feel wrong, set them once in the game:
+Menus and gameplay use the built-in pad.
+  A     shoot, and start side missions (taxi, police, ambulance, fire, pizza ...)
+  R1    shoot as well
+  D-pad walk / drive, same as the left stick
+If buttons feel wrong, set them once in the game:
   Settings > Controller Setup > Re-define Controls (use the Joypad option).
 The game remembers it in reVC.ini.
 

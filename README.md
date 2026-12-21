@@ -140,12 +140,21 @@ Every launch is logged to `Apps/GTAViceCity/log.txt`. Later launches skip the in
 ## Controls
 
 - **Menus and gameplay** use the TrimUI Smart Pro's built-in gamepad.
+- **Default layout:** A = shoot, and A also starts side missions (taxi, police, ambulance, fire, pizza…) while you are in the right vehicle. **R1 shoots too.** The **D-pad walks and drives** just like the left stick.
 - If the button layout doesn't feel right, remap it once inside the game:
   **Settings → Controller Setup → Re-define Controls → Joypad**.
   The game remembers your layout in `reVC.ini` inside the game folder.
 - **Custom SDL mapping (optional):** `controller_mapping.txt` next to `launch.sh` can hold one or more SDL
   [GameControllerDB](https://github.com/mdqinc/SDL_GameControllerDB) mapping lines. Any non-comment, non-empty line is passed to the engine as `SDL_GAMECONTROLLERCONFIG`. The shipped file contains only comments, so the game's own controller setup is used by default.
 - **Save games** are written by reVC into your game folder (its "user files" directory), alongside `reVC.ini`.
+
+### Fixes in this build
+
+- **Character centered:** the "mobile" colour filter no longer shifts the view - the engine now keeps its screen size in sync with the console's real 1280x720 framebuffer.
+- **Shots hit the aiming circle:** the bullet ray is computed exactly from the crosshair position and the current projection.
+- **Missions on A:** A starts side missions (taxi, police, ambulance, fire, pizza ...) in addition to shooting; **R1** shoots too.
+- **D-pad moves:** the D-pad now walks and drives exactly like the left stick.
+- **GLES mipmaps:** textures generate their mip chain on the GPU on GLES, avoiding corrupt/cropped mip levels.
 
 ---
 
@@ -186,7 +195,7 @@ If nothing is found, the launcher stops and writes `ERROR: gta-vc.exe not found 
 ```
 GTAViceCity/
 ├── bin/
-│   └── reVC                        # Native AArch64 reVC engine (ELF, ~4.2 MB)
+│   └── reVC                        # Native AArch64 reVC engine (ELF, ~6.5 MB)
 ├── lib/                            # Bundled AArch64 runtime libraries (loaded via LD_LIBRARY_PATH)
 │   ├── libopenal.so.1              #   OpenAL Soft — 3D audio / music
 │   ├── libmpg123.so.0              #   MP3 decoder for radio stations
