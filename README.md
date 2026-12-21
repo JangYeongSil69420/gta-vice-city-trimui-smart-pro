@@ -26,6 +26,14 @@ The launcher takes care of everything else: it finds your Vice City folder on th
 
 ---
 
+## Screenshots
+
+![GTA Vice City running on the TrimUI Smart Pro](screenshots/1.jpg)
+![GTA Vice City running on the TrimUI Smart Pro](screenshots/2.jpg)
+![GTA Vice City running on the TrimUI Smart Pro](screenshots/3.jpg)
+
+---
+
 ## Features
 
 - **Native AArch64 performance** — the reVC engine runs directly on the console's ARM64 CPU, no emulation layer.
